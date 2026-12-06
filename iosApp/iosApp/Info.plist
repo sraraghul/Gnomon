@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+    <key>NSCalendarsWriteOnlyAccessUsageDescription</key>
+    <string>Add events to your calendar when you schedule tasks or bookings.</string>
+    <key>NSRemindersFullAccessUsageDescription</key>
+    <string>Read and manage your reminders so your tasks stay in sync.</string>
+    <key>LSApplicationQueriesSchemes</key><array><string>mailto</string></array>
+</dict>
+</plist>
